@@ -1,0 +1,184 @@
+/* --- GLOBAL LAYOUT --- */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  padding: 0 15px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h2 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 2rem;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  margin-top: 5px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+@media(min-width: 768px) {
+  .content-grid {
+    grid-template-columns: 350px 1fr; /* Sidebar Form, Main Table */
+    align-items: start;
+  }
+}
+
+/* --- CARDS --- */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  border: 1px solid #f0f0f0;
+}
+
+.card-header {
+  background: #f8f9fa;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #34495e;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+/* --- FORM STYLES --- */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.required { color: #e74c3c; }
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+  box-sizing: border-box; /* Fix width issues */
+}
+
+.form-control:focus {
+  border-color: #3498db;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(52,152,219,0.1);
+}
+
+.form-check {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* --- BUTTONS --- */
+.btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: #3498db;
+  color: white;
+}
+.btn-primary:hover { background-color: #2980b9; }
+
+.btn-secondary {
+  background-color: #95a5a6;
+  color: white;
+}
+.btn-secondary:hover { background-color: #7f8c8d; }
+
+/* --- TABLE STYLES --- */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.styled-table th {
+  text-align: left;
+  padding: 12px 15px;
+  background-color: #fff;
+  color: #7f8c8d;
+  font-weight: 600;
+  border-bottom: 2px solid #eee;
+}
+
+.styled-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f1f1f1;
+  vertical-align: middle;
+}
+
+.styled-table tr:hover {
+  background-color: #fcfcfc;
+}
+
+.font-bold { font-weight: 600; color: #2c3e50; }
+.text-muted { color: #7f8c8d; font-size: 0.9rem; }
+.no-data { text-align: center; padding: 20px; color: #999; }
+
+/* --- BADGES --- */
+.badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.badge.success { background-color: #d4edda; color: #155724; }
+.badge.warning { background-color: #fff3cd; color: #856404; }
+
+/* --- ACTION BUTTONS --- */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+.btn-icon {
+  background: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 5px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+.btn-icon.edit:hover { background: #e3f2fd; }
+.btn-icon.delete:hover { background: #ffebee; }

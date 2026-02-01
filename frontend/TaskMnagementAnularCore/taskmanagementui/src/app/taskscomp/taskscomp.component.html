@@ -1,0 +1,103 @@
+<!-- Main Container -->
+<div class="container">
+  
+  <!-- Header -->
+  <div class="header">
+    <h2><i class="fas fa-tasks"></i> Task Management</h2>
+    <p class="subtitle">Manage your daily tasks efficiently</p>
+  </div>
+
+  <!-- Content Grid -->
+  <div class="content-grid">
+    
+    <!-- SECTION 1: FORM (Card Style) -->
+    <div class="card form-card">
+      <div class="card-header">
+        <h3>{{ editId === null ? 'Add New Task' : 'Edit Task' }}</h3>
+      </div>
+      
+      <div class="card-body">
+        <div class="form-group">
+          <label>Task Title <span class="required">*</span></label>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="e.g. Complete Report"
+            [(ngModel)]="taskForm.title"
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Description <span class="required">*</span></label>
+          <textarea
+            class="form-control"
+            rows="3"
+            placeholder="Task details..."
+            [(ngModel)]="taskForm.description">
+          </textarea>
+        </div>
+
+        <div class="form-check">
+          <input
+            type="checkbox"
+            id="statusCheck"
+            [(ngModel)]="taskForm.isCompleted"
+          />
+          <label for="statusCheck">Mark as Completed</label>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" (click)="saveTask()">
+            {{ editId === null ? 'Create Task' : 'Update Task' }}
+          </button>
+
+          <button *ngIf="editId !== null" class="btn btn-secondary" (click)="resetForm()">
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: LIST (Card Style) -->
+    <div class="card list-card">
+      <div class="card-header">
+        <h3>My Tasks</h3>
+      </div>
+      <div class="card-body table-responsive">
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Description</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let t of tasks">
+              <td class="font-bold">{{ t.title }}</td>
+              <td class="text-muted">{{ t.description }}</td>
+              <td>
+                <span [class]="t.isCompleted ? 'badge success' : 'badge warning'">
+                  {{ t.isCompleted ? 'Done' : 'Pending' }}
+                </span>
+              </td>
+              <td class="actions">
+                <button class="btn-icon edit" (click)="editTask(t)" title="Edit">
+                  ✏️
+                </button>
+                <button class="btn-icon delete" (click)="deleteTask(t.id)" title="Delete">
+                  🗑️
+                </button>
+              </td>
+            </tr>
+            <tr *ngIf="tasks.length === 0">
+              <td colspan="4" class="no-data">No tasks found. Start by adding one!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>

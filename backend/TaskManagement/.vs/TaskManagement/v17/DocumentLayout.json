@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Net Core\\TaskManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\datacontext\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\datacontext\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|d:\\dot net core\\taskmanagement\\taskmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{025E1401-9690-43A7-A9CF-55591F0ADE0A}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Controllers\\TaskController.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "TaskManagement\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:51:05.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Program.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Program.cs",
+              "RelativeToolTip": "TaskManagement\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:49:07.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Repositories\\TaskRepository.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "TaskManagement\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:48:20.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Repositories\\ITaskRepository.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskManagement\\Repositories\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:46:39.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Services\\TaskService.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskManagement\\Services\\TaskService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAswDwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:43:52.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Services\\ITaskService.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Services\\ITaskService.cs",
+              "RelativeToolTip": "TaskManagement\\Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:43:14.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Repositories\\IRepository.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "TaskManagement\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:39:06.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Repositories\\Repository.cs",
+              "RelativeToolTip": "TaskManagement\\Repositories\\Repository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:35:20.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagement\\appsettings.json",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\appsettings.json",
+              "RelativeToolTip": "TaskManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-27T05:32:55.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskDbContext.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\DataContext\\TaskDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\DataContext\\TaskDbContext.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\DataContext\\TaskDbContext.cs",
+              "RelativeToolTip": "TaskManagement\\DataContext\\TaskDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswBMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:15:42.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Task.cs",
+              "DocumentMoniker": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Models\\Task.cs",
+              "ToolTip": "D:\\Dot Net Core\\TaskManagement\\TaskManagement\\Models\\Task.cs",
+              "RelativeToolTip": "TaskManagement\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:12:52.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
